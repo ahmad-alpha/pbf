@@ -1,0 +1,57 @@
+﻿import { Player } from '@/types';
+
+export const mockPlayers: Player[] = [
+  {
+    id: '1',
+    name: 'Ali Raza',
+    photo: 'https://images.unsplash.com/photo-1549399542-f06bfd4587a7?w=400',
+    age: 28,
+    gender: 'Male',
+    region: 'Islamabad',
+    nationalRanking: 1,
+    localRanking: 1,
+    club: 'Islamabad Badminton Club',
+    achievements: ['Commonwealth Games 2022', 'Asian Championship 2023'],
+    matchesWon: 156,
+    matchesLost: 34,
+    socialMedia: {
+      facebook: 'alirazabad',
+      instagram: '@alirazabad',
+    },
+  },
+  {
+    id: '2',
+    name: 'Ayesha Khan',
+    photo: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400',
+    age: 25,
+    gender: 'Female',
+    region: 'Lahore',
+    nationalRanking: 2,
+    localRanking: 1,
+    club: 'Lahore Badminton Academy',
+    achievements: ['South Asian Games 2023', 'National Champion 2024'],
+    matchesWon: 142,
+    matchesLost: 28,
+    socialMedia: {
+      instagram: '@ayeshakhanbad',
+      twitter: '@ayeshakhan',
+    },
+  },
+  {
+    id: '3',
+    name: 'Hassan Ahmed',
+    photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400',
+    age: 23,
+    gender: 'Male',
+    region: 'Karachi',
+    nationalRanking: 5,
+    localRanking: 2,
+    club: 'Karachi Sports Complex',
+    achievements: ['Junior National Champion 2022', 'Provincial Gold 2024'],
+    matchesWon: 98,
+    matchesLost: 22,
+    socialMedia: {
+      facebook: 'hasanbadjunior',
+    },
+  },
+];

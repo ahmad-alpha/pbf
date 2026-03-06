@@ -1,0 +1,40 @@
+﻿import { Coach } from '@/types';
+
+export const mockCoaches: Coach[] = [
+  {
+    id: 'c1',
+    name: 'Muhammad Rashid',
+    photo: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400',
+    certification: 'Certified Level 3 - International',
+    region: 'Islamabad',
+    clubs: ['Islamabad Badminton Club', 'Pakistan Sports Board'],
+    contact: '+92-300-1234567',
+    email: 'rashid.coach@pbf.pk',
+    experience: 15,
+    specialization: ['Singles', 'Men\u0027s Doubles'],
+  },
+  {
+    id: 'c2',
+    name: 'Fatima Siddiqui',
+    photo: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400',
+    certification: 'Certified Level 2 - National',
+    region: 'Lahore',
+    clubs: ['Lahore Badminton Academy', 'Lahore Sports Club'],
+    contact: '+92-300-2345678',
+    email: 'fatima.coach@pbf.pk',
+    experience: 12,
+    specialization: ['Women\u0027s Singles', 'Mixed Doubles'],
+  },
+  {
+    id: 'c3',
+    name: 'Ahmed Hassan',
+    photo: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400',
+    certification: 'Certified Level 1 - Provincial',
+    region: 'Karachi',
+    clubs: ['Karachi Sports Complex', 'Sindh Badminton Association'],
+    contact: '+92-300-3456789',
+    email: 'ahmed.coach@pbf.pk',
+    experience: 8,
+    specialization: ['Youth Training', 'Fundamentals'],
+  },
+];
